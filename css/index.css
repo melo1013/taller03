@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f8fb;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    color: #0074D9;
+    margin-top: 40px;
+}
+
+ul {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    background: #fff;
+    margin-bottom: 20px;
+    border: 2px solid #0074D9;
+    border-radius: 8px;
+    transition: box-shadow 0.2s;
+}
+
+li:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+a {
+    display: block;
+    padding: 18px;
+    text-decoration: none;
+    color: #0074D9;
+    font-size: 1.1em;
+    font-weight: bold;
+    border-radius: 

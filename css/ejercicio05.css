@@ -1,0 +1,33 @@
+.contenedor
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background-color: lightyellow;
+}
+
+.contenedor h1 {
+    font-size: 2em;
+    color: darkblue;
+    text-align: center;
+}
+
+
+.contenedor img {
+    background-color: lightcoral;
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+
+}
+.contenedor parrafo-largo {
+    font-size: 1.5em;
+    color: blue;
+}
+.contenedor parrafo-corto {
+    font-size: 1em;
+    color: green;
+}
